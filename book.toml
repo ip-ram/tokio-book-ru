@@ -1,0 +1,14 @@
+[book]
+title = "Tokio на русском"
+authors = ["Перевод сообщества"]
+description = "Русский перевод официального учебного руководства Tokio для Rust."
+language = "ru"
+src = "src"
+
+[build]
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+smart-punctuation = true
